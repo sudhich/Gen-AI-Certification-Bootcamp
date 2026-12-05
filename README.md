@@ -2,10 +2,11 @@
 
 
 
-#### Skills----------
-===============================
-API
-Faiss
-Chromadb
-pinecone
-weaviate
+#### Skills----------   
+=============================== 
+API   
+Faiss  
+Chromadb  
+pinecone  
+weaviate  
+
