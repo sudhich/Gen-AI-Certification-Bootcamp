@@ -9,4 +9,5 @@ Faiss
 Chromadb  
 pinecone  
 weaviate  
+medichat project
 
