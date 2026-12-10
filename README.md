@@ -9,6 +9,7 @@ Faiss
 Chromadb  
 pinecone  
 weaviate  
-Qdrant
-medichat project
+Qdrant    
+medichat project  
+
 
