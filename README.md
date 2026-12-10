@@ -9,5 +9,6 @@ Faiss
 Chromadb  
 pinecone  
 weaviate  
+Qdrant
 medichat project
 
